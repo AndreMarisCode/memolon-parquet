@@ -30,7 +30,7 @@ REFERENCES & LINKS
   Read here: https://aclanthology.org/2020.acl-main.112/
 - Original Authors: Sven Buechel, Susanna Rücker, and Udo Hahn (JULIE Lab)
 - Original GitHub Repository: https://github.com/JULIELab/MEmoLon
-- Parquet Conversion Repository: https://github.com/deframer/memolon-parquet
+- Parquet Conversion Repository: https://github.com/AndreMarisCode/memolon-parquet
 =============================================================================
 """
 
